@@ -1,19 +1,8 @@
-# Arduino
-*.bin
-*.elf
-*.hex
-*.map
-
-# IDE
-.vscode/
-.idea/
+# Desktop Services Store
+.DS_Store
 
 # Credentials
 secrets.h
 
-# Development
+# Local dev/reference material
 .dev/
-
-# Max/MSP
-.DS_Store
-max/Screenshot*.png
